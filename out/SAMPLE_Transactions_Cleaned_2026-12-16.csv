@@ -1,0 +1,17 @@
+txn_id,date,merchant,category,amount,currency,method,notes
+TX-3001,2026-03-02,Acme Hardware,Hardware,1240.00,USD,Card,invoice 8812
+TX-3002,2026-03-03,Acme Hardware,Hardware,842.10,USD,Card,
+TX-3003,2026-03-04,Blue Bottle Café,Food & Beverage,312.75,USD,Card,team lunch
+TX-3006,2026-03-07,Peak Logistics,Logistics,2400.00,USD,Wire,freight Q1
+TX-3013,2026-03-13,Blue Bottle Cafe,Food & Beverage,64.50,USD,Card,
+TX-3014,2026-03-14,Acme Hardware,Hardware,2180.00,USD,Card,invoice 8820
+TX-3015,2026-03-15,Northwind Supply,Supplies,1050.00,USD,ACH,
+TX-3016,2026-03-16,Peak Logistics,Logistics,2400.00,USD,Wire,freight Q1
+TX-3017,2026-03-17,Vertex Cloud,Software,4200.00,USD,ACH,annual subscription
+TX-3018,2026-03-18,Summit Tools,Supplies,310.40,USD,Card,
+TX-3020,2026-03-20,Vantage Media,Marketing,875.00,USD,Card,
+TX-3021,2026-03-21,Lakeside Fuel,Fuel,132.60,USD,Card,
+TX-3022,2026-03-22,Blue Bottle Café,Food & Beverage,48.90,USD,Card,
+TX-3023,2026-03-23,Vertex Cloud,Software,350.00,USD,ACH,add-on seats
+TX-3024,2026-03-24,Harbor Freight,Supplies,1875.25,USD,Wire,equipment
+TX-3025,2026-03-25,Summit Tools,Supplies,1120.00,USD,Card,
